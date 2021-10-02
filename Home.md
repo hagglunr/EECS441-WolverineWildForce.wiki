@@ -1,5 +1,10 @@
 Welcome to the EECS441-WolverineWildForce wiki! You can navigate to any of the following links using the Table of Contents.
 
-# Table of Contents
-1. 
-2. 
+#Table of Contents:
+Your final project documentation should consist of these six parts:
+
+0. Getting Started
+1. Model and Engine
+2. APIs and Controller
+3. View UIUX
+4. Team Roster
