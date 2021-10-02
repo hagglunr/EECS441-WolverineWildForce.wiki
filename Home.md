@@ -7,4 +7,4 @@ Your final project documentation should consist of these six parts:
 1. [Model And Engine](https://github.com/hagglunr/EECS441-WolverineWildForce/wiki/1.-Model-and-Engine)
 2. [APIs and Controller](https://github.com/hagglunr/EECS441-WolverineWildForce/wiki/2.-APIs-and-Controller)
 3. [View UIUX](https://github.com/hagglunr/EECS441-WolverineWildForce/wiki/3.-View-UIUX)
-4. Team Roster
+4. [Team Roster](https://github.com/hagglunr/EECS441-WolverineWildForce/wiki/Team-Roster)
