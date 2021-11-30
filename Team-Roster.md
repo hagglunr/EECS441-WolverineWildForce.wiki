@@ -9,7 +9,7 @@ Navigation display, Position accumulator from sensor data, Sensor MVP Video Demo
 
 
 ## Marco Comandante Lou
-
+Search, Navigation and Reposition UIs, Arrival pop-up, Final UI/UX presentation, Skeletal Product Video Demo
 
 ## Mark Wassink
 
