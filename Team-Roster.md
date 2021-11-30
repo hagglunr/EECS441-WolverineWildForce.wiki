@@ -2,7 +2,7 @@
 
 
 ## Lisa Cao
-Proposal presentation, Search page, Navigation and reposition UI, Arrival pop-up
+Proposal presentation, Storyboard illustration, UI/UX testing video edit, Search page, Navigation and reposition UI, Arrival pop-up
 
 ## Roy Hagglund
 Navigation display, Position accumulator from sensor data, MVP Video Demo
