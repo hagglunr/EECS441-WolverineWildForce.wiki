@@ -1,21 +1,21 @@
 ## Jad Beydoun
-
+My work was primarily on the backend data of GPS points in the Node and NodeStore classes, as well as storing location data from the database (many of us worked on creating/debugging this in different parts of the application). I also worked with Min Jae and Nick to create the backend structure of MGuide and created the code for the user's location, although it was ultimately left unused in our MVP. Finally, I helped with gathering GPS location nodes through Google Earth & Maps and then verified our GPS data through in-person and mathematical measurements of the BBB interior.
 
 ## Lisa Cao
-Proposal presentation, Storyboard illustration, UI/UX testing video edit, Search page, Navigation and reposition UI, Arrival pop-up
+I mainly worked on the front-end of the app, including the search page, the navigation UI, and the arrival pop-up message. My objective was to make it as true to our initial UI/UX design as possible, such as with the searchable list of destinations and the UI element placements. I also worked with other members to merge our code together. As for non-programming contributions, I presented the project proposal, illustrated the storyboard, and edited the UI/UX testing video. Creative and visual tasks like these are my strong point.
 
 ## Roy Hagglund
-Navigation display, Position accumulator from sensor data, MVP Video Demo
+I worked on the backend of the app. During the skeletal phase, I helped Mark make the display in OpenGL. This was also the point where we made our initial progress on getting our step counter to work. During the MVP phase, I worked on tracking the user’s position using Android phone sensor data, namely from the accelerometer, gyroscope, and magnetometer. While I do think that this location tracker can be improved, I made a working solution in the time that we had. Lastly, I worked with Nick to plan, record, and edit the MVP demo video showcasing our project’s features.
 
 
 ## Marco Comandante Lou
-Search, Navigation and Reposition UIs, Arrival pop-up, Final UI/UX presentation, Skeletal Product Video Demo
+My primary work in the project was to build the frontend code for our indoor navigation app, including the Search and Navigation pages. My objective was to make sure the UX flow of our app matches with our UIUX design, such as the transition between Search and Navigation events, and the changing of the Navigation UI components when some buttons are clicked. I also worked on fetching the building and room data from the backend and made sure they are correctly displayed in the Search page. As for non-technical contributions, I planned for and conducted the Usability Test for our product to help expose the shortages of our UIUX design and made improvements on it. I also presented and demoed our skeletal product as our midterm deliverable.
 
 ## Mark Wassink
 Created methods for retrieving data and creating a usable map from them. Most of the app's graphical features (drawing points, lines, floor plan, pan, zoom, floor switching, repositioning) were done by me with some help from Roy. There is also code for an additional tool that can create points on a floor plan for later use. Several of the floors and floor plans were created this way. Although we did not do a good job planning on what to do when creating the floor plans, I believe it was a reasonable solution to a problem that needed fixing.
 
 ## Max You
-
+I created the backend using Django and deployed an Amazon EC2 server with Gunicorn and Nginx. The database was created using a SQL database PostgreSQL. This configuration allowed our application to send Get requests and fetch all the nodes and floor plan images for appropriate buildings and floors using query. I also added a path where developers can add additional nodes to the database and wrote a script in NodeJS that would automatically send Post requests for each node that the teammates have written in a JSON file. On the frontend, I contributed to writing an algorithm for finding the fastest path to the destination from the user’s location to the destination, as well as the code to find the closest entrance that the user should enter using their GPS coordinates and the coordinates of each entrance.
 
 ## Nicholas Walters
 My main focus throughout the project was the unseen code working in the backend. Specifically, I made the pathfinding algorithm (using A* algorithm) to determine the fastest path through nodes. I also worked on the node data structure, as well as the communication with the backend to retrieve node and building information. I also prototyped the method for storing nodes by generating point maps on Google Earth of each floor in the BBB, and converting this to a JSON format that allows for simple and scalable node storage. Toward the end of the project, I worked to integrate my system with the relative coordinate system that Mark developed, which connected with the pathfinding algorithm. Finally, I worked with Roy to plan and record the MVP demo video to showcase the project.
