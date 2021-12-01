@@ -12,7 +12,7 @@ Navigation display, Position accumulator from sensor data, MVP Video Demo
 Search, Navigation and Reposition UIs, Arrival pop-up, Final UI/UX presentation, Skeletal Product Video Demo
 
 ## Mark Wassink
-
+Created methods for retrieving data and creating a usable map from them. Most of the app's map features (drawing points, lines, floor plan, pan, zoom, floor switching, repositioning) were done by me with some help from Roy. There is also code for an additional tool that can create points on a floor plan for later use. Several of the floors and floor plans were created this way. Although we did not do a good job planning on what to do when this problem came, I believe it was a reasonable solution to a problem that needed fixing.
 
 ## Max You
 
