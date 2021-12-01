@@ -14,7 +14,7 @@ My primary work in the project was to build the frontend code for our indoor nav
 ## Mark Wassink
 Created methods for retrieving data and creating a usable map from them. Most of the app's graphical features (drawing points, lines, floor plan, pan, zoom, floor switching, repositioning) were done by me with some help from Roy. There is also code for an additional tool that can create points on a floor plan for later use. Several of the floors and floor plans were created this way. Although we did not do a good job planning on what to do when creating the floor plans, I believe it was a reasonable solution to a problem that needed fixing.
 
-## Max You
+## Min Jae You
 I created the backend using Django and deployed an Amazon EC2 server with Gunicorn and Nginx. The database was created using a SQL database PostgreSQL. This configuration allowed our application to send Get requests and fetch all the nodes and floor plan images for appropriate buildings and floors using query. I also added a path where developers can add additional nodes to the database and wrote a script in NodeJS that would automatically send Post requests for each node that the teammates have written in a JSON file. On the frontend, I contributed to writing an algorithm for finding the fastest path to the destination from the user’s location to the destination, as well as the code to find the closest entrance that the user should enter using their GPS coordinates and the coordinates of each entrance.
 
 ## Nicholas Walters
