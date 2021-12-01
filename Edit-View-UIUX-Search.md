@@ -13,11 +13,11 @@
   * Search for both building and room then look for results
   * Upon entering the fields, the user can hit search
   * **Justification:** in usability tests, all users were able to identify how to finish searching by entering both the room and the building as a string; however, since this activity is very similar to our final activity, we believe this is an acceptable change and the results would not differ
-<img src="https://github.com/hagglunr/EECS441-WolverineWildForce/blob/main/assets/s1.PNG" width="200" height="440" />
-<img src="https://github.com/hagglunr/EECS441-WolverineWildForce/blob/main/assets/s2.PNG" width="200" height="440" />
-<img src="https://github.com/hagglunr/EECS441-WolverineWildForce/blob/main/assets/s3.PNG" width="200" height="440" />
-<img src="https://github.com/hagglunr/EECS441-WolverineWildForce/blob/main/assets/s4.PNG" width="200" height="440" />
-<img src="https://github.com/hagglunr/EECS441-WolverineWildForce/blob/main/assets/s9.PNG" width="200" height="440" />
+<img src="https://github.com/hagglunr/EECS441-WolverineWildForce/blob/main/assets/mvp_search_pier.png" width="200" height="440" />
+<img src="https://github.com/hagglunr/EECS441-WolverineWildForce/blob/main/assets/mvp_search_searching_building.png" width="200" height="440" />
+<img src="https://github.com/hagglunr/EECS441-WolverineWildForce/blob/main/assets/mvp_search_bbb.png" width="200" height="440" />
+<img src="https://github.com/hagglunr/EECS441-WolverineWildForce/blob/main/assets/mvp_search_searching_room.png" width="200" height="440" />
+<img src="https://github.com/hagglunr/EECS441-WolverineWildForce/blob/main/assets/mvp_search_complete.png" width="200" height="440" />
 
 
 * Begin Navigating:
@@ -46,6 +46,7 @@
   * Once the user has reached their destination, they will be notified by the app
   * **Justification:** Users performed better in our usability tests when there were fewer buttons. For example, in mockup A, one of the users was unable to find the "End Navigation" slower because of all of the other buttons on the screen at the time. As such, the destination reached is large and only has one option, which takes it to the front screen.
 <img src="https://github.com/hagglunr/EECS441-WolverineWildForce/blob/main/assets/s8.PNG" width="200" height="440" />
+
 
 
 
