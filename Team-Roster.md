@@ -14,8 +14,7 @@ My primary work in the project was to build the frontend code for our indoor nav
 ## Mark Wassink
 Created methods for retrieving data and creating a usable map from them. All of the app's graphical features (drawing points, lines, floor plan, pan, zoom, floor switching, repositioning) were done by me with some help from Roy. There is also code for an additional tool that can create points on a floor plan for later use (branch "editor"). The connections for Michigan League were created this way. I contributed to most (if not all) of the other MVP features of the app not originally designated for me, partly by putting the app together and partly through bug fixing. Wrote ~50% of the Kotlin code for the project (some with help from Roy)
 
-## Min Jae You
-Project Manager
+## Min Jae You, Project Manager
 I created the backend using Django and deployed an Amazon EC2 server with Gunicorn and Nginx. The database was created using a SQL database PostgreSQL. This configuration allowed our application to send Get requests and fetch all the nodes and floor plan images for appropriate buildings and floors using query. I also added a path where developers can add additional nodes to the database and wrote a script in NodeJS that would automatically send Post requests for each node that the teammates have written in a JSON file. On the frontend, I contributed to writing an algorithm for finding the fastest path to the destination from the user’s location to the destination, as well as the code to find the closest entrance that the user should enter using their GPS coordinates and the coordinates of each entrance.
 
 ## Nicholas Walters
